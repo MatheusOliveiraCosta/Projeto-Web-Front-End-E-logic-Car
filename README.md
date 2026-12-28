@@ -72,7 +72,7 @@ O código foi validado de acordo com os seguintes critérios:
 
 Você pode acessar a versão publicada do projeto através do GitHub Pages no link abaixo:
 
-> **[Acessar o site E-Logic Car][([LINK DO GITHUB PAGES])](https://matheusoliveiracosta.github.io/Projeto-Web-Front-End-E-logic-Car/)**
+> **[Acessar o site E-Logic Car](https://matheusoliveiracosta.github.io/Projeto-Web-Front-End-E-logic-Car/)**
 
 ---
 
